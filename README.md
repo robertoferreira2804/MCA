@@ -19,7 +19,7 @@ This repository contains the R codes used in the paper:
  
 - **R/Program_F_BE.R**:  Implements the Brook–Evans (B&E) method to obtain control limits and ARL₀ for comparison with MCA.
  
-- **R/Program_G_MCA_FFT.R** — Implements MCA-FFT. It reconstructs the Weibull sample-sum distribution by FFT convolution of the kernel from the first row of (M^*), retains the first (d) states, and renormalizes their probabilities. It computes control limits, in-control ARL (ARL₀), and, optionally, out-of-control ARL (ARL₁).
+- **R/Program_G_MCA_FFT.R** — Implements MCA-FFT. It reconstructs the Weibull sample-sum distribution by FFT convolution of the kernel from the first row of (M^*), retains the first (d) states, and renormalizes their probabilities. It computes control limits, in-control ARL (ARL₀), and, optionally, out-of-control ARL (ARL₁). It also computes the probability that the untruncated discretized sum exceeds the upper bound Ly, supporting the truncation error assessment presented in Section IV-C of the article.
 
 - **Program_H_PhaseI_ARL0.R** — Uses MCA-FFT to evaluate how estimating Weibull parameters from Phase I samples affects the control limits and the conditional in-control ARL (CARL₀). It summarizes the results across simulated Phase I samples.
   
